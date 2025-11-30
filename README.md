@@ -4,6 +4,9 @@ A real-time stock price tracking application for Android built with Jetpack Comp
 
 ## Overview
 
+![Stock Manager Demo](assets/demo_view.jpg)
+
+
 Stock Manager implements a modern Android architecture for real-time data streaming. The application connects to a WebSocket server, continuously sends mock price updates, receives echoed responses, and renders them in a scrollable list sorted by price. Core features include connection state management, exponential backoff reconnection, and reactive UI updates via Kotlin Flow.
 
 ## Architecture
@@ -139,14 +142,6 @@ cd StockManager
 - **Start/Stop Control:** Toggle button to manage the price feed
 - **Dark Mode Support:** Full theme support (light/dark)
 - **Exponential Backoff:** Intelligent reconnection strategy with stability monitoring
-
-## Screenshots
-
-![Stock Manager Demo](assets/demo_view.jpg)
-
-The app displays a real-time scrollable list of stock prices sorted by value (highest at top), with connection status indicator (green dot) and pause/resume controls in the top bar. Price changes are displayed with directional indicators (↑ for increases, ↓ for decreases) in contrasting colors.
-
-**Left:** Dark theme with connected status. **Right:** Light theme variant showing real-time price updates sorted by value.
 
 ## Assumptions & Trade-offs
 
